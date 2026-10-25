@@ -114,3 +114,7 @@ can occur due to incorrect calibration or other data-collection issues.
 
 For the remaining dataset requirements and recommendations, refer to
 SmolVLA.
+
+##Links
+
+Youtube - https://www.youtube.com/watch?v=nihP1Q1utgY&t=11s
