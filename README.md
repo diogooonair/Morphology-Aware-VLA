@@ -118,3 +118,22 @@ SmolVLA.
 ##Links
 
 Youtube - https://www.youtube.com/watch?v=nihP1Q1utgY&t=11s
+
+## Paper and Citation
+
+Our work was presented at the Portuguese Conference on Pattern Recognition (RECPAD 2026).
+
+**Morphology-Aware Vision-Language-Action Models for Robotic Manipulation**
+
+[Read the paper (PDF)](paper/RECPAD2026.pdf)
+
+If you use this work in your research, please cite:
+
+```bibtex
+@inproceedings{ventura2026morphology,
+  title     = {Morphology-Aware Vision-Language-Action Models for Robotic Manipulation},
+  author    = {Ventura, Diogo and Alves, Ana Cristina and Gaspar, Pedro D. and Pereira, Nuno},
+  booktitle = {Portuguese Conference on Pattern Recognition (RECPAD 2026)},
+  year      = {2026}
+}
+```
